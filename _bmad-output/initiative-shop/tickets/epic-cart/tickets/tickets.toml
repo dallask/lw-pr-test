@@ -1,0 +1,22 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Show the cart total"
+description = "cart_total sums price times quantity over the lines and rounds to cents."
+verify = "Unit tests show an empty cart totals 0 and lines are summed."
+covers = ["E01-REQ-01", "E01-REQ-02"]
+hitl = false
+risk = "low"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Apply a discount code"
+description = "apply_code takes 10% off for SAVE10 and raises ValueError naming any unknown code."
+verify = "Unit tests show SAVE10 takes 10% off and an unknown code raises an error naming it."
+covers = ["E01-REQ-03", "E01-REQ-04"]
+after = ["1.1"]
+hitl = false
+risk = "low"
+refine = true

@@ -1,0 +1,6 @@
+[[epic]]
+id = 1
+slug = "epic-cart"
+title = "The cart totals correctly"
+description = "The cart shows a correct total, with discount codes."
+covers = []
