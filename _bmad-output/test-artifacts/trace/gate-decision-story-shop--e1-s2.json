@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "evaluated_at": "2026-12-18T05:39:04.000Z",
+  "repo": "lw-pr-test",
+  "target": { "type": "story", "id": "1.2", "label": "Story 1.2: Apply a discount code" },
+  "collection_status": "COLLECTED",
+  "gate_basis": "priority_thresholds",
+  "gate_status": "PASS",
+  "gate_policy": {
+    "p0_required": 100,
+    "p1_target": 90,
+    "p1_minimum": 80,
+    "overall_minimum": 80,
+    "sources": {
+      "p0_required": "skill defaults",
+      "p1_target": "skill defaults",
+      "p1_minimum": "skill defaults",
+      "overall_minimum": "skill defaults"
+    }
+  },
+  "rationale": "P0 coverage is 0% (required: 100%). 2 critical requirement(s) below FULL coverage.",
+  "p0_status": "NOT_MET",
+  "p1_status": "MET",
+  "overall_status": "NOT_MET",
+  "critical_open": 2,
+  "links": {
+    "trace_report_path": "_bmad-output/test-artifacts/trace/traceability-matrix-story-shop--e1-s2.md",
+    "trace_report_url": "",
+    "artifact_url": "",
+    "journey_evidence_url": ""
+  }
+}
